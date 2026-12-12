@@ -9,6 +9,11 @@ after four billion years:
 
 > I gave them tides and a night light; they left me a flag and a golf ball.
 
+The line is built as an unbalanced exchange: the Moon's gifts are vast and
+daily (tides, moonlight), while humanity's return gifts are two small Apollo
+leftovers. That scale mismatch is the joke, and putting the golf ball last
+lets the smallest, silliest object carry the punchline.
+
 This is an improved entry for the [make.fun bounty](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-the-moon-s-review-of-f0bbf32e).
 The previous live entry ranked R2 2765/3619 (judge 464,444), outside the
 $2 / 3-place prize zone. This candidate passed a blind two-way panel against
